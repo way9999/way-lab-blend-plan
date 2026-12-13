@@ -1,0 +1,14 @@
+[
+  ".gitignore",
+  "LICENSE",
+  "README.md",
+  "blend_io.py",
+  "contract.json",
+  "demo.json",
+  "docs/design.md",
+  "project.py",
+  "pyproject.toml",
+  "release-files.json",
+  "selfcheck.py",
+  "uv.lock"
+]

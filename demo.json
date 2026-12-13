@@ -1,0 +1,11 @@
+{
+  "lots": [
+    {"id": "low", "kind": "stock", "limit_kg": 100, "cost_per_kg": 1, "yield": 1, "assay": {"A": [0.001, 0.002]}},
+    {"id": "regular", "kind": "stock", "limit_kg": 125, "cost_per_kg": 2, "yield": 0.8, "assay": {"A": [0.008, 0.010]}},
+    {"id": "supply", "kind": "purchase", "limit_kg": 100, "cost_per_kg": 6, "yield": 1, "assay": {"A": [0.001, 0.002]}}
+  ],
+  "orders": [
+    {"id": "standard", "demand_kg": 100, "spec": {"A": [0, 0.010]}},
+    {"id": "strict", "demand_kg": 100, "spec": {"A": [0, 0.002]}}
+  ]
+}

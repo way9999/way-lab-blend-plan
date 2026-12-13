@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "scope": "Continuous lot allocation for offline planning. No process, property or certification claims.",
+  "units": {"limit_kg": "input kg", "demand_kg": "retained kg", "cost_per_kg": "currency per input kg", "assay": "mass fraction in retained output", "spec": "inclusive mass fraction bounds"},
+  "objective": "Minimum total input cost over all orders. Every order must be filled exactly. Stock and purchase caps are shared by all orders.",
+  "uncertainty": "Meet each lower bound at the low endpoint, each upper bound at the high endpoint. Never assume a missing assay is zero. Fixed lot yield, proportional material loss.",
+  "demo": {"joint_cost": 350, "sequential_cost": 700, "joint_purchase_kg": 0, "sequential_purchase_kg": 100, "joint_loss_kg": 25, "reversed_joint_cost": 350, "reversed_sequential_cost": 350},
+  "tests": ["competing orders", "reverse priority", "non-unit yield", "midpoint passing but interval failing", "lower and upper composition bounds", "stock exhaustion", "individually feasible but jointly infeasible", "empty orders", "missing and malformed assay", "exact rational reference on small cases"],
+  "exit_codes": {"0": "joint optimum verified", "2": "invalid input", "3": "joint infeasible", "4": "numerical or solver failure"}
+}
